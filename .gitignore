@@ -25,3 +25,6 @@ npm-debug.log*
 # Dependencies (if any)
 node_modules/
 
+
+# Claude Code local config
+.claude/
