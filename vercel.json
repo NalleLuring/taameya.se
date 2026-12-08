@@ -5,6 +5,18 @@
   "framework": null,
   "rewrites": [
     {
+      "source": "/favicon.ico",
+      "destination": "/images/favicon.png"
+    },
+    {
+      "source": "/apple-touch-icon.png",
+      "destination": "/images/webclip.png"
+    },
+    {
+      "source": "/apple-touch-icon-precomposed.png",
+      "destination": "/images/webclip.png"
+    },
+    {
       "source": "/(.*)",
       "destination": "/$1"
     }
@@ -18,7 +30,33 @@
           "value": "public, max-age=3600"
         }
       ]
+    },
+    {
+      "source": "/images/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    },
+    {
+      "source": "/(css|js)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
+    },
+    {
+      "source": "/(favicon.ico|apple-touch-icon.png|apple-touch-icon-precomposed.png)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
     }
   ]
 }
-
